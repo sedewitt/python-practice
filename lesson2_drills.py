@@ -14,13 +14,16 @@
 # Drill 2: Make a list of 5 test scores.
 # Use a loop with a running total to add them up.
 # After the loop, calculate and print the average.
-scores = [85, 95, 82, 78, 90]
-total = sum(scores)
-Avg = sum(scores) / 5
+points = [24,31,18,27,22,34]
+total = 0
 
-for score in scores:
-    print(score)
-    print(Avg(score))
+for point in points:
+    total = total + point
+ppg = total / len(points)
+print(f'total = {total}')
+print(f'points per game is {ppg}')
+    
+    
     
 
 # Drill 3: Copy the shooting_line function from Lesson 1.
