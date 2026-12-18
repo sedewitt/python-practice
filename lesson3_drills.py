@@ -30,20 +30,30 @@
 # doesn't crash the program.
 # Test it with: {"name": "Bench Guy", "made": 0, "attempted": 0}
 
-bench = {'name':'seth', 'shots_made':0, 'shots_attempted':0}
-starter = {'name':'stephen','shots_made':9, 'shots_attempted':15}
-def shooting_percentage(player):
-    if player['shots_attempted'] == 0:
-        percentage = 0.0
+# bench = {'name':'seth', 'shots_made':0, 'shots_attempted':0}
+# starter = {'name':'stephen','shots_made':9, 'shots_attempted':15}
+# def shooting_percentage(player):
+#     if player['shots_attempted'] == 0:
+#         percentage = 0.0
+#     else:
+#         percentage = (player['shots_made'] / player['shots_attempted']) * 100
+#     return(f'{player['name']} made {player['shots_made']} of {player['shots_attempted']} shots({percentage}%')
+
+# print(shooting_percentage(bench))
+# print(shooting_percentage(starter))
+
+rookie = {'name':'kevin', 'shots_made':0, 'games':0}
+veteran = {'name':'jalen','shots_made':540, 'games':20}
+def ppg(player):
+    if player['games'] == 0:
+        ppg = 0.0
     else:
-        percentage = (player['shots_made'] / player['shots_attempted']) * 100
-    return(f'{player['name']} made {player['shots_made']} of {player['shots_attempted']} shots({percentage}%')
+        ppg = player['shots_made']/ player['games']
+    return(f'{player['name']} made {player['shots_made']} in {player['games']} games and averaged {ppg} points per game')
 
-print(shooting_percentage(bench))
-print(shooting_percentage(starter))
+print(ppg(rookie))
+print(ppg(veteran))
 
-
-     
 
 
 # Drill 3: Find the top shooter
