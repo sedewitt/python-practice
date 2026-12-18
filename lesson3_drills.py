@@ -42,17 +42,17 @@
 # print(shooting_percentage(bench))
 # print(shooting_percentage(starter))
 
-rookie = {'name':'kevin', 'shots_made':0, 'games':0}
-veteran = {'name':'jalen','shots_made':540, 'games':20}
-def ppg(player):
-    if player['games'] == 0:
-        ppg = 0.0
-    else:
-        ppg = player['shots_made']/ player['games']
-    return(f'{player['name']} made {player['shots_made']} in {player['games']} games and averaged {ppg} points per game')
+# rookie = {'name':'kevin', 'shots_made':0, 'games':0}
+# veteran = {'name':'jalen','shots_made':540, 'games':20}
+# def ppg(player):
+#     if player['games'] == 0:
+#         ppg = 0.0
+#     else:
+#         ppg = player['shots_made']/ player['games']
+#     return(f'{player['name']} made {player['shots_made']} in {player['games']} games and averaged {ppg} points per game')
 
-print(ppg(rookie))
-print(ppg(veteran))
+# print(ppg(rookie))
+# print(ppg(veteran))
 
 
 
@@ -62,3 +62,52 @@ print(ppg(veteran))
 # Print: Top shooter: Andre (60.0%)
 # Hint: track two things as you loop - the best percentage so far
 # AND the player who has it.
+
+# team = [
+#     {"name": "Marcus", "made": 9, "attempted": 18},
+#     {"name": "Andre", "made": 12, "attempted": 20},
+#     {"name": "Jay", "made": 5, "attempted": 10},
+#     {"name": "Bench Guy", "made": 0, "attempted": 0},
+# ]
+
+# def shooting_pct(player):
+#     if player['attempted'] == 0:
+#         return 0.0
+#     return (player['made'] / player['attempted']) * 100
+
+# best_pct = 0 
+# best_name = 0
+
+# for player in team:
+#     pct = shooting_pct(player)
+#     if pct > best_pct:
+#         best_pct = pct
+#         best_name = player['name']
+        
+# print(f' top shooter: {best_name} ({best_pct}%)')
+
+
+
+
+roster = [
+    {"name": "Kevin", "points": 540, "games": 20},
+    {"name": "Jalen", "points": 0, "games": 0},
+    {"name": "Luka", "points": 870, "games": 29},
+    {"name": "Tyrese", "points": 418, "games": 19},
+]
+
+def shooting_ppg(player):
+    if player['games'] == 0:
+        return 0.0
+    return player['points'] / player['games']
+
+best_ppg = 0
+best_name = 0
+
+for player in roster:
+    ppg = shooting_ppg(player)
+    if ppg > best_ppg:
+        best_ppg = ppg
+        best_name = player['name']
+        
+print(f' best ppg {best_name} {best_ppg}')
