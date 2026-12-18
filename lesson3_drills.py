@@ -1,0 +1,39 @@
+# Lesson 3 Drills
+
+# Drill 1: Grade checker
+# Write a function letter_grade(score) that returns:
+#   "A" for 90 and above
+#   "B" for 80-89
+#   "C" for 70-79
+#   "F" for anything below 70
+# Test it with 95, 85, 72, and 50.
+
+scores = [95,85,72,50]
+def letter_grade(score):
+
+    if score >= 90:
+        return 'A'
+    elif score >= 80:
+        return 'B'
+    elif score >= 70:
+        return 'C'
+    else:
+        return 'F'
+    
+for s in scores:
+    print(letter_grade(s))
+    
+
+
+# Drill 2: Safe shooting percentage
+# Update the shooting_line function so a player with 0 attempts
+# doesn't crash the program.
+# Test it with: {"name": "Bench Guy", "made": 0, "attempted": 0}
+
+
+# Drill 3: Find the top shooter
+# Use a team list of player dictionaries.
+# Loop through it and find the player with the highest shooting percentage.
+# Print: Top shooter: Andre (60.0%)
+# Hint: track two things as you loop - the best percentage so far
+# AND the player who has it.
